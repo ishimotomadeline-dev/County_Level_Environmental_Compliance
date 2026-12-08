@@ -27,4 +27,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: Dwv_executed
-          path: Dwv_executed.ipynb
+          path: Environmental_Compliance_Analysis/Dwv_executed.ipynb
